@@ -1,0 +1,6 @@
+{
+  "name": "Critter Grid",
+  "description": "A colorful animal-themed Tic Tac Toe game for kids with playful sound effects, four storybook worlds, and 1-player or 2-player modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
